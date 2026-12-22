@@ -40,47 +40,47 @@ First published version
 ### SCREENSHOTS
 <img width="767" height="543" alt="afbeelding" src="https://github.com/user-attachments/assets/b7c96861-b9e4-4c48-ad5b-4e2a8537a037" />
 
-Main help with FATSHELL.G4B /? (switch takes '?', 'help' or with hypen(s) before too)  
+#### Main help with FATSHELL.G4B /? (switch takes '?', 'help' or with hypen(s) before too)
 <img width="1430" height="795" alt="afbeelding" src="https://github.com/user-attachments/assets/a811e3f3-ac6f-4e9d-aed6-90a71bec9ad2" />
 
-Default Black screen after 'grub> FATSHELL.G4B' without VOLUME1/FOLDER1/ VOLUME2/FOLDER2/  
+#### Default Black screen after 'grub> FATSHELL.G4B' without VOLUME1/FOLDER1/ VOLUME2/FOLDER2/
 <img width="1427" height="795" alt="afbeelding" src="https://github.com/user-attachments/assets/09248743-758e-4bb1-ac6c-c91851593e2b" />
 
-Inline help on Main menu  
+#### Inline help on Main menu
 <img width="1439" height="810" alt="afbeelding" src="https://github.com/user-attachments/assets/598e65fa-2285-4a6b-abfa-a85513c74d1f" />
 
-Example of browsing two FAT volumes, watch active file operations in Main menu  
+#### Example of browsing two FAT volumes, watch active file operations in Main menu
 <img width="1433" height="800" alt="afbeelding" src="https://github.com/user-attachments/assets/c1f4a6af-2634-4011-9e8c-040975d7e7ad" />
 
-Example of browsing source EXFAT volume with Target FAT, watch active file operations in Main menu and filesize as Properties on EXFAT only  
+#### Example of browsing source EXFAT volume with Target FAT, watch active file operations in Main menu and filesize as Properties on EXFAT only
 <img width="1428" height="796" alt="afbeelding" src="https://github.com/user-attachments/assets/cfae1658-9e1b-4673-b7aa-8dcc6bfb6f60" />
 
-Example of browsing FAT volume with File Properties of IO.SYS  
+#### Example of browsing FAT volume with File Properties of IO.SYS
 <img width="1429" height="799" alt="afbeelding" src="https://github.com/user-attachments/assets/807b2797-39dd-474e-88d5-6c1a7cf3a431" />
 
-Inline help on Configuration menu after 'Quit' in Main menu  
+#### Inline help on Configuration menu after 'Quit' in Main menu
 <img width="1427" height="797" alt="afbeelding" src="https://github.com/user-attachments/assets/a48002cc-ee9c-4714-a8e2-bd8d76ba64e6" />
 
-Inline help on Color menu  
+#### Inline help on Color menu
 <img width="1438" height="804" alt="afbeelding" src="https://github.com/user-attachments/assets/bb46b2b6-d0cc-4397-b274-93b5f9cd3b0f" />
 
-Color Preset 'Orange/Brown' and Menu item 'Save'  
+#### Color Preset 'Orange/Brown' and Menu item 'Save'
 <img width="1280" height="716" alt="afbeelding" src="https://github.com/user-attachments/assets/de25f696-2470-4560-bfe2-ab11afb37d12" />
 
-Example of use of spaces/= from command-line: 'grub> FATSHELL.G4B' (fd1)/Windows\ 10/ (fd1)/Windows\ 10/L\ \=\ F\ \=\ N/' (watch Single lining Window)  
+#### Example of use of spaces/= from command-line: 'grub> FATSHELL.G4B' (fd1)/Windows\ 10/ (fd1)/Windows\ 10/L\ \=\ F\ \=\ N/'
 <img width="1422" height="795" alt="afbeelding" src="https://github.com/user-attachments/assets/8185d066-b5cf-47fa-9fff-a0fba08ad3d2" />
 
-Example of browsing FAT volume with Folder Properties of folder with max number of files supported  
+#### Example of browsing FAT volume with Folder Properties of folder with max number of files supported
 <img width="1422" height="799" alt="afbeelding" src="https://github.com/user-attachments/assets/fd1f8195-5db2-4a32-a83f-ceded531a6f4" />
 
-Example of copying full folder from EXFAT source to FAT target (Short File Names only)  
+#### Example of copying full folder from EXFAT source to FAT target (Short File Names only)
 <img width="1424" height="799" alt="afbeelding" src="https://github.com/user-attachments/assets/8359ebeb-096c-4341-ab97-d0a5df13bb9b" />
 
-Example of warning before deleting full folder on FAT  
-<img width="1422" height="794" alt="afbeelding" src="https://github.com/user-attachments/assets/9c2224d8-bb2f-486f-9578-789e143ca261" />
+#### Example of warning before deleting full folder on FAT (watch Single lining Window)
+<img width="1423" height="794" alt="afbeelding" src="https://github.com/user-attachments/assets/d9fe87a2-576b-4752-9950-44bb9b899aa6" />
 
-And after deleting  
-<img width="1423" height="800" alt="afbeelding" src="https://github.com/user-attachments/assets/c698df30-e0a4-47ae-a076-a91702934406" />
+#### And after deleting (watch new Cursor position)
+<img width="1422" height="797" alt="afbeelding" src="https://github.com/user-attachments/assets/3dfad1fd-326a-4338-a050-c70049add603" />
 
-After copying full content of Device to FAT target  
+#### After copying full content of Device to FAT target
 <img width="1428" height="801" alt="afbeelding" src="https://github.com/user-attachments/assets/c98d092a-014a-4e24-bb48-cc5ee1644596" />
