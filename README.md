@@ -26,8 +26,8 @@ Unsupported: UTF8 and chars '?', ':', '%', '\', '*', '|', '>' and '"';
 Max 9999 8.3 files+folders browsed in one directory (Long File Names less).  
 Colors: 14 presets available, full personal choices can be saved to FATSHELL.DAT  
 Grub4dos version >= 20240226 has a bug in function 'vol': extra zero in floppies.  
- Browsing (fd00) is still okay and (fd0) and (fd1) are given at the end.  
- Workaround: use menu-item 'Go' to browse 'higher' floppie instances.  
+  Browsing (fd00) is still okay and (fd0) and (fd1) are given at the end.  
+  Workaround: use menu-item 'Go' to browse 'higher' floppie instances.  
 
 #### ATTRIBFT.LLL
 Concept of 'Loosely Linked Library' is an idea of Wonko the Sane (Jaclaz)  
@@ -84,3 +84,7 @@ First published version
 
 #### After copying full content of Device to FAT target
 <img width="1428" height="801" alt="afbeelding" src="https://github.com/user-attachments/assets/c98d092a-014a-4e24-bb48-cc5ee1644596" />
+
+#### Bug in function 'vol' regarding floppies of newer Grub4dos versions (>=20240226)
+<img width="1424" height="796" alt="afbeelding" src="https://github.com/user-attachments/assets/764a0688-9f0d-498c-9fd4-7d6792f64f1c" />
+
